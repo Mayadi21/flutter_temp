@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_application_1/form_login.dart';
+import 'package:belajar/form_login.dart';
 
 // Definisi model data untuk setiap halaman onboarding
 class OnboardingContent {

@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_application_1/edit_profile.dart';
+import 'package:belajar/edit_profile.dart';
 
 class LoginPage extends StatelessWidget {
   const LoginPage({super.key});
